@@ -1,5 +1,7 @@
 # hsi-operator
 
+> **Consolidated (2026-12-17):** Active maintenance of our model-invariant AI-agent workflow and human-in-the-loop practices has moved to **[rivendale/overbuilt](https://github.com/rivendale/overbuilt)** (see [`PLAYBOOK.md`](https://github.com/rivendale/overbuilt/blob/main/PLAYBOOK.md)), alongside **[gems.wiki](https://gems.wiki/)** and **[resourcehub.net](https://resourcehub.net/)**. This repository is preserved as a read-only reference.
+
 A skill that keeps a human at the strategic level of agent work.
 
 Agents are good at producing things and bad at knowing whether anyone wanted them. This
