@@ -20,7 +20,6 @@ Each sibling is maintained separately and links back here.
 | data that may never reach a hosted model; local models and runtimes, private search, finding personal information | [local-ai](https://github.com/rivendale/local-ai) | models by hardware, a local classifier, private document search, PII tools |
 | building from open source instead of from scratch; what a license lets you reuse | [opensource](https://github.com/rivendale/opensource) | license-checked catalogs of games and software, and build playbooks; safe public-page readers in [`tools/web`](https://github.com/rivendale/opensource/tree/main/tools/web), merged in [opensource#20](https://github.com/rivendale/opensource/pull/20) on 2026-10-07 |
 | running services on your own machines: WSL, systemd user services, networking, sync and backup, alerting | [homelab](https://github.com/rivendale/homelab) | each rule with the failure behind it and a check you can run |
-| a second opinion on AI-produced work: red-team a plan, claim or decision, review one pull request, assess a shared link | [ai-redteam](https://github.com/rivendale/ai-redteam) | adversarial-review skills and paste-in prompts, with a published eval set |
 | checking marketing or product claims against the seller's pages and independent evidence | [factcheck](https://github.com/rivendale/factcheck) | fact-check skill, paste-in prompt and offline claim evals |
 
 The same facts for a program are in [`repos.json`](repos.json). `evals/siblings/` fails CI when
